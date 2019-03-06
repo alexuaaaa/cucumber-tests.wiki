@@ -23,3 +23,6 @@
             `<class name="cucumber.runner.RunnerTest"/>`
         `</classes>`
     `</test> <!-- Test -->`
+
+Note:
+> http://www.tothenew.com/blog/parallel-execution-with-selenium-grid/
