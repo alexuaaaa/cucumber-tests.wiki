@@ -1,0 +1,25 @@
+Running the hub:
+java -jar selenium-server-standalone-3.141.59.jar -role hub
+
+Running node one with firefox:
+java -Dwebdriver.gecko.driver="C:\geckodriver.exe" -jar "C:\seleniumGrid\selenium-server-standalone-3.141.59.jar" -role webdriver -hub "http://localhost:4444/grid/register/" -browser browserName=firefox -port 5556 -maxSession 2
+
+Running node two with chrome
+java -jar "C:\seleniumGrid\selenium-server-standalone-3.141.59.jar" -role webdriver -hub "http://localhost:4444/grid/register/" -browser browserName=chrome -port 5557 -maxSession 2
+
+Set in testng.xml:
+<suite name="Suite" parallel="tests" thread-count="2">
+    <test name="Test with Firefox">
+        <parameter name="browserType" value="firefox"/>
+        <parameter name="platform" value="WINDOWS"/>
+        <classes>
+            <class name="cucumber.runner.RunnerTest"/>
+        </classes>
+    </test> <!-- Test -->
+    <test name="Test with Chrome">
+        <parameter name="browserType" value="chrome"/>
+        <parameter name="platform" value="WINDOWS"/>
+        <classes>
+            <class name="cucumber.runner.RunnerTest"/>
+        </classes>
+    </test> <!-- Test -->
