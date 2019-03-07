@@ -28,8 +28,8 @@
         <parameter name="platform" value="WINDOWS"/>
         <classes>
             <class name="cucumber.runner.RunnerTest"/>
-        </classes>`
-    `</test> <!-- Test -->`
+        </classes>
+    </test> <!-- Test -->`
 
 Note:
 > http://www.tothenew.com/blog/parallel-execution-with-selenium-grid/
