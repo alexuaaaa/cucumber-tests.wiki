@@ -7,6 +7,13 @@
 ## Running node two with chrome
 `java -jar "C:\seleniumGrid\selenium-server-standalone-3.141.59.jar" -role webdriver -hub "http://localhost:4444/grid/register/" -browser browserName=chrome -port 5557 -maxSession 2`
 
+## Grid console:
+`ex: http://localhost:4444/grid/console`
+
+## Nodes url:
+http://<ip>:<port>/wd/hub
+`ex: http://192.168.167.21:5556/wd/hub`
+
 ## Set in testng.xml:
 `<suite name="Suite" parallel="tests" thread-count="2">`
     `<test name="Test with Firefox">`
