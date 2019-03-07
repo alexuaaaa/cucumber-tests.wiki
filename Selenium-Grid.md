@@ -43,6 +43,7 @@ Once the Admin hub is setup successfully, we can setup the individual nodes for 
 
 Note:
 > http://www.tothenew.com/blog/parallel-execution-with-selenium-grid/
+> https://developers.perfectomobile.com/pages/viewpage.action?pageId=21435360
 
 ### RemoteWebdriver:
 `driver = new RemoteWebDriver(new URL(url + "/wd/hub"), capability);`
