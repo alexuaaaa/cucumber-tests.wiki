@@ -11,6 +11,12 @@ Once the Admin hub is setup successfully, we can setup the individual nodes for 
 `java -Dwebdriver.chrome.driver="C:\selenium\chromedriver.exe" -Dwebdriver.internetexplorer.driver="C:\selenium\IEDriverServer.exe" -Dwebdriver.gecko.driver="C:\selenium\geckodriver.exe" -jar "C:\selenium\selenium-server-standalone-3.5.0.jar" -role node -hub "http://<your_ip_here>:4444/grid/register/"`
 > where <your_ip_here> is machine A ip
 
+## O machine B we should have
+* selenium standalone server - selenium jar server.
+* chrome driver - A Chrome WebDriver implementation that controls a Chrome browser running on the local machine.
+* Gecko Driver - Gecko driver is WebDriver implementation that controls a gecko browser such as firefox running on the local machine.
+* IE driver - The InternetExplorerDriver is a standalone server which implements WebDriver's wire protocol that controls IE browser on the local machine.
+
 ## Running node one with firefox:
 `java -Dwebdriver.gecko.driver="C:\geckodriver.exe" -jar "C:\seleniumGrid\selenium-server-standalone-3.141.59.jar" -role webdriver -hub "http://localhost:4444/grid/register/" -port 5556 -maxSession 4 -browser browserName=firefox,maxInstances=2`
 
