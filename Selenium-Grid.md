@@ -23,8 +23,10 @@ Once the Admin hub is setup successfully, we can setup the individual nodes for 
 ### Node versus webrdriver
 
 ### maxInstances versus maxSessions
-
-
+MaxInstances how many instances of same version of browser can run over the Remote System.
+> -browser browserName=firefox,version=12,maxInstances=5,platform=LINUX
+  -browser browserName=InternetExplorer,version=9.0,maxInstances=5,platform=LINUX
+It can be run 5 instances of Firefox 12 and as well as 5 instances of IE9 at the same time in remote machine. So total user can run 10 instances of different browsers (FF12 & IE9) in parallel.
 
 ## Set in testng.xml:
  > <suite name="Suite" parallel="tests" thread-count="2">
