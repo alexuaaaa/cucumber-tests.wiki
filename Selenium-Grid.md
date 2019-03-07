@@ -25,7 +25,7 @@ Once the Admin hub is setup successfully, we can setup the individual nodes for 
 ### maxInstances versus maxSessions
 
 ## Set in testng.xml:
- `<suite name="Suite" parallel="tests" thread-count="2">
+ > <suite name="Suite" parallel="tests" thread-count="2">
     <test name="Test with Firefox">
          <parameter name="browserType" value="firefox"/>
          <parameter name="platform" value="WINDOWS"/>
@@ -39,7 +39,7 @@ Once the Admin hub is setup successfully, we can setup the individual nodes for 
        <classes>
             <class name="cucumber.runner.RunnerTest"/>
          </classes>
-     </test> <!-- Test -->`
+     </test> <!-- Test -->
 
 Note:
 > http://www.tothenew.com/blog/parallel-execution-with-selenium-grid/
