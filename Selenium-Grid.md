@@ -24,6 +24,8 @@ Once the Admin hub is setup successfully, we can setup the individual nodes for 
 
 ### maxInstances versus maxSessions
 
+
+
 ## Set in testng.xml:
  > <suite name="Suite" parallel="tests" thread-count="2">
     <test name="Test with Firefox">
