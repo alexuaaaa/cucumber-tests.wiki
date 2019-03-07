@@ -71,6 +71,9 @@ Note:
 > http://www.tothenew.com/blog/parallel-execution-with-selenium-grid/
 > https://developers.perfectomobile.com/pages/viewpage.action?pageId=21435360
 
+Note:
+> thread-count number should be equal as the maxSession is set in nodes values
+
 ### RemoteWebdriver:
 `driver = new RemoteWebDriver(new URL(url + "/wd/hub"), capability);`
   1. You can use the RemoteWebDriver to directly talk to a Selenium Standalone. That is when you would pass it the IP of the node. [ You can see this yourself if you start a standalone using java -jar selenium-server-standalone.jar ] You will see a line as below. ex: `http://127.0.0.1:4444/wd/hub`
