@@ -20,6 +20,7 @@ Url: http://chromedriver.chromium.org/downloads
 Url: https://github.com/mozilla/geckodriver/releases 
 * IE driver - The InternetExplorerDriver is a standalone server which implements WebDriver's wire protocol that controls IE browser on the local machine.
 Url: https://github.com/SeleniumHQ/selenium/wiki/InternetExplorerDriver
+Note: it should be clear that 32/64 bits version correspond with browser versions.
 
 ## Running node one with firefox:
 `java -Dwebdriver.gecko.driver="C:\geckodriver.exe" -jar "C:\seleniumGrid\selenium-server-standalone-3.141.59.jar" -role webdriver -hub "http://localhost:4444/grid/register/" -port 5556 -maxSession 4 -browser browserName=firefox,maxInstances=2`
