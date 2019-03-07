@@ -15,20 +15,20 @@
 `ex: http://192.168.167.21:5556/wd/hub`
 
 ## Set in testng.xml:
-`<suite name="Suite" parallel="tests" thread-count="2">`
-    `<test name="Test with Firefox">`
-        `<parameter name="browserType" value="firefox"/>`
-        `<parameter name="platform" value="WINDOWS"/>`
-        `<classes>`
-            `<class name="cucumber.runner.RunnerTest"/>`
-        `</classes>`
-    `</test> <!-- Test -->`
-    `<test name="Test with Chrome">`
-        `<parameter name="browserType" value="chrome"/>`
-        `<parameter name="platform" value="WINDOWS"/>`
-        `<classes>`
-            `<class name="cucumber.runner.RunnerTest"/>`
-        `</classes>`
+`<suite name="Suite" parallel="tests" thread-count="2">
+    <test name="Test with Firefox">
+        <parameter name="browserType" value="firefox"/>
+        <parameter name="platform" value="WINDOWS"/>
+        <classes>
+            <class name="cucumber.runner.RunnerTest"/>
+        </classes>
+    </test> <!-- Test -->
+    <test name="Test with Chrome">
+        <parameter name="browserType" value="chrome"/>
+        <parameter name="platform" value="WINDOWS"/>
+        <classes>
+            <class name="cucumber.runner.RunnerTest"/>
+        </classes>`
     `</test> <!-- Test -->`
 
 Note:
