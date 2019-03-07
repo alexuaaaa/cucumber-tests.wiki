@@ -4,6 +4,9 @@ Once the Admin hub is setup successfully, we can setup the individual nodes for 
 ## Running the hub:
 `java -jar selenium-server-standalone-3.141.59.jar -role hub`
 
+## Running the hub on different machine A:
+`java -jar <selenium_standalone_server_file_name_here> -role hub -host <your_ip_here>`
+
 ## Running node one with firefox:
 `java -Dwebdriver.gecko.driver="C:\geckodriver.exe" -jar "C:\seleniumGrid\selenium-server-standalone-3.141.59.jar" -role webdriver -hub "http://localhost:4444/grid/register/" -port 5556 -maxSession 4 -browser browserName=firefox,maxInstances=2`
 
