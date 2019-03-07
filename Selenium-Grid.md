@@ -12,6 +12,7 @@ Once the Admin hub is setup successfully, we can setup the individual nodes for 
 > where <your_ip_here> is machine A ip
 
 ## On machine B we should have
+* java --version to be installed.
 * selenium standalone server - selenium jar server. 
 Url: https://docs.seleniumhq.org/download/
 * chrome driver - A Chrome WebDriver implementation that controls a Chrome browser running on the local machine.
