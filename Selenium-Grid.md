@@ -23,13 +23,13 @@ Url: https://github.com/SeleniumHQ/selenium/wiki/InternetExplorerDriver
 Note: it should be clear that 32/64 bits version correspond with browser versions.
 
 ## Running node one with firefox:
-`java -Dwebdriver.gecko.driver="C:\geckodriver.exe" -jar "C:\seleniumGrid\selenium-server-standalone-3.141.59.jar" -role webdriver -hub "http://localhost:4444/grid/register/" -port 5556 -maxSession 4 -browser browserName=firefox,maxInstances=2`
+> java -Dwebdriver.gecko.driver="C:\geckodriver.exe" -jar "C:\seleniumGrid\selenium-server-standalone-3.141.59.jar" -role webdriver -hub "http://localhost:4444/grid/register/" -port 5556 -maxSession 4 -browser browserName=firefox,maxInstances=2
 
 ## Running node two with chrome:
-`java -Dwebdriver.chrome.driver="C:\seleniumGrid\chromedriver.exe" -jar "C:\seleniumGrid\selenium-server-standalone-3.141.59.jar" -role webdriver -hub "http://localhost:4444/grid/register/" -port 5557 -maxSession 4 -browser browserName=chrome,maxInstances=2`
+> java -Dwebdriver.chrome.driver="C:\seleniumGrid\chromedriver.exe" -jar "C:\seleniumGrid\selenium-server-standalone-3.141.59.jar" -role webdriver -hub "http://localhost:4444/grid/register/" -port 5557 -maxSession 4 -browser browserName=chrome,maxInstances=2
 
 ## Running node three with firefox and chrome:
-`java -Dwebdriver.gecko.driver="C:\geckodriver.exe" -Dwebdriver.chrome.driver="C:\seleniumGrid\chromedriver.exe" -jar "C:\seleniumGrid\selenium-server-standalone-3.141.59.jar" -role node -hub "http://localhost:4444/grid/register/" -port 5599 -maxSession 4 -browser browserName=chrome,maxInstances=2 -browser browserName=firefox,maxInstances=2`
+> java -Dwebdriver.gecko.driver="C:\geckodriver.exe" -Dwebdriver.chrome.driver="C:\seleniumGrid\chromedriver.exe" -jar "C:\seleniumGrid\selenium-server-standalone-3.141.59.jar" -role node -hub "http://localhost:4444/grid/register/" -port 5599 -maxSession 4 -browser browserName=chrome,maxInstances=2 -browser browserName=firefox,maxInstances=2
 
 ## Grid console:
 `ex: http://localhost:4444/grid/console`
