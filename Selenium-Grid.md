@@ -11,7 +11,7 @@
 `ex: http://localhost:4444/grid/console`
 
 ## Nodes url:
-http://<ip>:<port>/wd/hub
+`http://<ip>:<port>/wd/hub`
 `ex: http://192.168.167.21:5556/wd/hub`
 
 ## Set in testng.xml:
