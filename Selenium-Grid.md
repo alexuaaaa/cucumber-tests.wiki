@@ -1,3 +1,6 @@
+## Connecting all Nodes to the HUB
+Once the Admin hub is setup successfully, we can setup the individual nodes for IE, Chrome, Firefox & Safari respectively. My recommendation would be to setup each browser node independently. The reason being is that if one node goes down, it doesn’t bring the other node’s down.
+
 ## Running the hub:
 `java -jar selenium-server-standalone-3.141.59.jar -role hub`
 
