@@ -11,7 +11,7 @@ Once the Admin hub is setup successfully, we can setup the individual nodes for 
 `java -Dwebdriver.chrome.driver="C:\seleniumGrid\chromedriver.exe" -jar "C:\seleniumGrid\selenium-server-standalone-3.141.59.jar" -role webdriver -hub "http://localhost:4444/grid/register/" -port 5557 -maxSession 4 -browser browserName=chrome,maxInstances=2`
 
 ## Running node three with firefox and chrome:
-java -Dwebdriver.gecko.driver="C:\geckodriver.exe" -Dwebdriver.chrome.driver="C:\seleniumGrid\chromedriver.exe" -jar "C:\seleniumGrid\selenium-server-standalone-3.141.59.jar" -role node -hub "http://localhost:4444/grid/register/" -port 5599 -maxSession 4 -browser browserName=chrome,maxInstances=2 -browser browserName=firefox,maxInstances=2
+`java -Dwebdriver.gecko.driver="C:\geckodriver.exe" -Dwebdriver.chrome.driver="C:\seleniumGrid\chromedriver.exe" -jar "C:\seleniumGrid\selenium-server-standalone-3.141.59.jar" -role node -hub "http://localhost:4444/grid/register/" -port 5599 -maxSession 4 -browser browserName=chrome,maxInstances=2 -browser browserName=firefox,maxInstances=2`
 
 ## Grid console:
 `ex: http://localhost:4444/grid/console`
