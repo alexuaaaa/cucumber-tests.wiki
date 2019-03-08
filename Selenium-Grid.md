@@ -19,7 +19,8 @@ Url: https://www.linode.com/docs/development/nodejs/install-configure-selenium-g
 * selenium standalone server - selenium jar server. 
 Url: https://docs.seleniumhq.org/download/
 * chrome driver - A Chrome WebDriver implementation that controls a Chrome browser running on the local machine.
-Url: http://chromedriver.chromium.org/downloads
+> Url: http://chromedriver.chromium.org/downloads
+> Url Chromium Linux: https://pkgs.org/download/chromium-driver
 * Gecko Driver - Gecko driver is WebDriver implementation that controls a gecko browser such as firefox running on the local machine.
 Url: https://github.com/mozilla/geckodriver/releases 
 * IE driver - The InternetExplorerDriver is a standalone server which implements WebDriver's wire protocol that controls IE browser on the local machine.
