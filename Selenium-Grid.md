@@ -85,3 +85,6 @@ Note:
 ### For parallel execution use
 `public static ThreadLocal<RemoteWebDriver> dr = new ThreadLocal<RemoteWebDriver>`
 This will provide a ThreadLocal which will keep a local copy of driver
+
+### Execution of the tests for testng.xml
+`mvn clean test`
