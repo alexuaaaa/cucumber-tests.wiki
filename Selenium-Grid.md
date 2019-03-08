@@ -90,3 +90,6 @@ This will provide a ThreadLocal which will keep a local copy of driver
 
 ### Execution of the tests for testng.xml
 `mvn clean test -pl :<groupID_maven_project>`
+
+### Android
+> https://www.howtogeek.com/164570/how-to-install-android-in-virtualbox/
