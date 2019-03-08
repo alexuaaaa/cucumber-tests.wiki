@@ -87,4 +87,4 @@ Note:
 This will provide a ThreadLocal which will keep a local copy of driver
 
 ### Execution of the tests for testng.xml
-`mvn clean test`
+`mvn clean test -pl :<groupID_maven_project>`
