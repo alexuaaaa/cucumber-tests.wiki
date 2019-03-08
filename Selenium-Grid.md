@@ -14,7 +14,7 @@ Once the Admin hub is setup successfully, we can setup the individual nodes for 
 ## On machine B we should have
 * install all the browsers need it.
 * java --version to be installed. 
-Url: https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-18-04
+Url: https://www.linode.com/docs/development/nodejs/install-configure-selenium-grid-ubuntu-16-04/
 * selenium standalone server - selenium jar server. 
 Url: https://docs.seleniumhq.org/download/
 * chrome driver - A Chrome WebDriver implementation that controls a Chrome browser running on the local machine.
