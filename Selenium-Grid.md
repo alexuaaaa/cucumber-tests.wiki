@@ -10,6 +10,7 @@ Once the Admin hub is setup successfully, we can setup the individual nodes for 
 ## Running the node on different machine B:
 `java -Dwebdriver.chrome.driver="C:\selenium\chromedriver.exe" -Dwebdriver.internetexplorer.driver="C:\selenium\IEDriverServer.exe" -Dwebdriver.gecko.driver="C:\selenium\geckodriver.exe" -jar "C:\selenium\selenium-server-standalone-3.5.0.jar" -role node -hub "http://<your_ip_here>:4444/grid/register/"`
 > where <your_ip_here> is machine A ip
+> ifconfig if machine is linux
 
 ## On machine B we should have
 * install all the browsers need it.
