@@ -2,7 +2,7 @@
 
 ### POM dependences
 
-` <dependency>
+> <dependency>
             <groupId>org.seleniumhq.selenium</groupId>
             <artifactId>selenium-java</artifactId>
             <version>${selenium-java.version}</version>
@@ -21,4 +21,4 @@
             <groupId>io.cucumber</groupId>
             <artifactId>cucumber-java</artifactId>
             <version>4.2.6</version>
-        </dependency>`
+        </dependency>
