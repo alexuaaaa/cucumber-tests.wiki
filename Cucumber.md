@@ -22,3 +22,8 @@
             <artifactId>cucumber-java</artifactId>
             <version>4.2.6</version>
         </dependency>
+           <dependency>
+            <groupId>io.cucumber</groupId>
+            <artifactId>cucumber-core</artifactId>
+            <version>4.2.6</version>
+        </dependency>
