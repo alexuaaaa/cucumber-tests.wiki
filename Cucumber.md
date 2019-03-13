@@ -5,7 +5,7 @@
 > <dependency>
             <groupId>org.seleniumhq.selenium</groupId>
             <artifactId>selenium-java</artifactId>
-            <version>${selenium-java.version}</version>
+            <version>3.14.0</version>
         </dependency>
         <dependency>
             <groupId>io.cucumber</groupId>
